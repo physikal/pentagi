@@ -2421,7 +2421,7 @@ Edit the configuration for `frontend` in `.vscode/launch.json` file:
 - `VITE_API_URL` - Backend API URL. *Omit* the URL scheme (e.g., `localhost:8080` *NOT* `http://localhost:8080`)
 - `VITE_USE_HTTPS` - Enable SSL for the server (default: `false`)
 - `VITE_PORT` - Port to run the server (default: `8000`)
-- `VITE_HOST` - Host to run the server (default: `0.0.0.0`)
+- `VITE_HOST` - Host to run the server (default: `localhost`; set this to opt in to another interface, such as `0.0.0.0`)
 
 ### Running the Application
 
